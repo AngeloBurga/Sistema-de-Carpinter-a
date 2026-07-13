@@ -39,7 +39,7 @@ public class PanelImagenAltaCalidad extends JPanel {
 
             // Dibujar la imagen escalada para que ocupe casi todo el panel
             // Puedes cambiar '500, 500' por las dimensiones que desees
-            g2d.drawImage(imagen, 0, 0, 100, 100, this);
+            g2d.drawImage(imagen, 0, 0 , 220, 220, this);
 
             g2d.dispose(); // Liberar recursos
         }
